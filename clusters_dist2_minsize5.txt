@@ -1,0 +1,432 @@
+WORD SIMILARITY CLUSTERING RESULTS
+================================================================================
+Max distance: 2
+Min cluster size: 5
+Total clusters: 1,652
+Clustering time: 0s
+
+
+Cluster 1 (size: 369,127):
+Zwinglian, Zwingli, Zwingle, Zingale, zingel, zizel, zizzle, zizzles, zizzled, wuzzled, wuzzle, wuzzy, wuzzer, wuther, zither, zwitter, zittern, zitter, zoster, zosters ... (+369,107 more)
+  (Cluster too large - showing first 1000 words)
+  Sample: Zwinglian, Zwingli, Zwingle, Zingale, zingel, zizel, zizzle, zizzles, zizzled, wuzzled, wuzzle, wuzzy, wuzzer, wuther, zither, zwitter, zittern, zitter, zoster, zosters, Zosterops, Zosteria, Zostera, Zoser, Zosma, Zusman, Zurvan, Zurn, zuza, ZZZ, zZt, Zui, ZWEI, Zweig, zig, Zug, Zuni, zunis, Zupus, Zulus, Zulu, Zu-zu, wuzu, wut, ZST, Zsa, z's, ZPG, Zoug, Zosi, zowie, zoris, zorro, Zorn, ZPRSN, uprun, utrum, vitrum, Vitus, zits, zoos, zori, Zorine, Zrike, Zrich, Zwick, Zwicky, Zwickau, zinky, zonks, zounds, zoons, zooty, zootomy, zootomic, zootoxin, urotoxin, uroxin, urosis, zoosis, zootic, Zootoca, zootypic, zootype, topotype, topotypic, topotypical, toponymical, toponymics, toponyms, toponymous, toponymies, toponymist, toponymic, toponymy, toponymal, trionymal, trionym, Trionyx, trionfo, trionfi, triones, urines, writes, wrote, zlote, zooter, zoopery, zoosperm, zoospore, zoosporic, zoospores, zoosporous, zoophorous, zophorus, zophori, Zophar, zonnar, zoonal, zoonule, zoonite, zorgite, zurlite, zunyite, zonite, zoolite, zoolitic, zoonotic, zoonosis, zoosmosis, osmosis, zymosis, zymotic, zumatic, zeugmatic, neumatic, termatic, triatic, viatic, vraic, WRAC, zac, zoo, Zora, Zorina, Zosima, Zosimus, Zoilus, zorils, zorillos, zorrillo, zorillo, zorilles, zorille, zorillas, zorilla, zoril, Zorah, Zorana, Zuzana, Zuian, Zunian, Zontian, Zortman, workman, Wormian, Wurmian, wurmal, wurzel, xurel, Zurek, Zoubek, Zobe, zubr, Zurbar, Zurbaran, Z-bar, zonar, zoona, zoo's, zoon, zoonic, zoonomic, zoonomist, zootomist, zootomies, zoologies, zoologized, zoologize, zoologist, zoologists, urologists, virologists, virologist, virologies, virologic, virological, virologically, serologically, stereologically, teleologically, theologically, untheologically, untheological, untheologic, untheologize, theologize, topologize, tropologized, tropologize, tropologies, tropologic, tropological, tropologically, topologically, zoologically, zootomically, zootomical, zoonomical, zoonomia, zoonomy, zoology, zoologic, zoological, zymological, zymologic, zymotoxic, mycotoxic, myotonic, syntonic, subtonic, sultanic, Vulcanic, vulpinic, vulpinite, vulsinite, vulcanite, vulcanizes, vulgarizes, vulgarizers, vulgarizer, vulgarized, vulgarize, vulgarwise, vulgarlike, vulgarise, vulgars, vulvas, vulvo-, vulvar, vulvate, vulval, vulvae, vulva, vuln, Wun, Zen, zonk, zoom, zooms, zoomed, zooid, zool., zool, zooks, zookers, zoners, Zonurus, zonurid, zonuroid, zonoid, zooids, zooidal, toroidal, toroids, viroids, voids, zoid, zoo-, zono-, Zonta, zonula, zonure, Zoque, Zoquean, Zoilean, Zoilla, Zolly, Zwolle, Zollie, zombie, zombis, zombiism, zombiisms, obiisms, opiism, spyism, Sufism, unism, zoism, Zolaism, Zolaize, Zuluize, Zolaist, zoonist, zoocyst, zoocystic, urocystic, urolytic, urologic, urotoxic, urotoxies, urotoxia, urotoxy, urology, virology, vinology, urinology, uronology, urbanology, uranology, runology, ufology, ovology, toxology, tsiology, triology, Turkology, tokology, tropology, trophology, trichology, trichotomy, trichotomic, trichromic, tricrotic, tricrotism, trichroism, trichroic, trichrome, urochrome, gyrochrome, cytochrome, phytochrome, photochromy, photodromy, phototropy, prototrophy, prototrophic, prototroph, prototroch, prototrochal, phototroph, phototropic, phototropism, aphototropism, diaphototropism, diaphototropic, aphototropic, phototrophic, phototrophy, phototrope, phototype, prototypes, prototypic, prototyping, prototypical, prototypically, phototypically, phototropically, photolytically, phonotypically, phonotypical, phonotypic, phototypic, phototonic, Photronic, protonic, Tritonic, uvitonic, uvitinic, uvitic, vitric, vitro-, vitrous, wintrous, wondrous, wondrously, sonorously, unsonorously, unsonorous, unonerous, unponderous, unponderously, unplunderously, unslanderously, unslanderous, unplunderous, plunderous, thunderous, tinderous, tinders, zingers, zithers, zitherns, zithern, Withers, writhes, wrothe, wrothly, wrothily, wrothy, wroth, zeroth, zeros, Zeus, Zoes, zones, zonules, zonulet, zonule, zonulas, zonular, zonulae, venulae, venulose, venulous, venules, veruled, viroled, voled, zoned, zonked, zoner, zonic, zoning, zooming, zonking, zinging, zipping, zippingly, whippingly, whoopingly, wooingly, wrongly, wrongs, wrung, wurrung, wurrus, wursts, wust, zest, zoist, zoistic, Zolaistic, soloistic, sophistic, unsophistic, unsophistical, unsophisticate, unsophisticated, unsophisticatedly, sophisticatedly, sophisticated, sophisticator, sophistication, unsophistication, desophistication, sophisticative, sophisticating, sophistications, sophisticate, sophisticates, sophisticant, sophistical, sophistically, unsophistically, nonsophistically, nonsophistical, nonsophistic, desophisticate, outsophisticated, outsophisticate, sophists, Sophistry, sophister, Sophist, Sothis, this, xis, Ziv, Zoie, zone, Zonda, zudda, zerda, zira, Zona, Zonnya, Zondra, Zongora, zingara, Zungaria, Zonaria, zonary, zonate, Zouave, zouaves, soaves, wolves, wovens, Wrens, WRVS, WVS, ZGS, Zoi, Zond, zonal, Zonian, zogan, Zola, Zomba, zombi, zombies, Zobias, zoysias, Zoysia, zoopsia, zoospgia, zooecia, zoothecia, zoothecium, zootheism, zootheist, zootheistic, nontheistic, untheistic, unthematic, untheatric, untheatrical, untheatrically, unthematically, untheistically, untheistical, undeistical, nondeistical, nontheistical, pantheistical, unpantheistical, unpantheistically, pantheistically, nontheistically, nonthematically, nontheatrically, nontheatrical, nontheatric, nonthematic, nonschematic, unschematic, unschismatic, unschismatical, schismatical, seismatical, stigmatical, stigmatically, enigmatically, unenigmatically, unenigmatical, unenigmatic, unstigmatic, unsigmatic, unsomatic, urosomatic, urosomitic, urosomite, urosome, wosome, wunsome, woesome, worksome, worrisome, worrisomely, wearisomely, wearisome, weirdsome, wildsome, Winsome, wittome, wittols, wittolly, wittol, Wotton, wotting, writing, Writings, writinger, wringer, zinger, Zipper, zipppier, zipppiest, zippiest, zippier, zippers, Zippora, Zipporah, zippered, zipped, zippy, Zips, zizz, zizit, zizith, Zizia, Zizania, zizany, zigan, Zoan, zoll, Zullo, Zulch, Zurich, zarnich, zarnec, Zarger, zigger, zingier, Zinsser, zinober, Zingiber, zingiberol, zingiberone, zingiberene, zingerone, vinegerone, wingier, wonkier, worrier, wrier, wrive, wroke, wrox, Xerox, zero, zogo, zokor, Zohar, Zohara, Zohak, Zoha, Zoila, zolle, Zolner, Zolnay, Zsolway, Solway, Volnay, Vonny, wonna, xoana, Zoara, Zwart, Zoar, zoic, zoetic, zoftig, zaftig, zati, ZMRI, ziti, zitzit, zitzith, tzitzith, tzitzit, Tzotzil, tzitzis, zitis, Zitah, Zitvaa, Zita, zoea, Zosema, Zulema, Zuleika, Ulrika, Urita, writs, WRT, zit, Zoe, zoeas, zoeal, zoeae, Zoba, zod, Zoldi, Zoltai, woleai, Wolenik, olenid, solenoid, splenoid, splenoma, spleno-, steno-, xeno-, Zeno, zobo, zocco, zucco, Zuccaro, Zucchero, zucchetto, zuchetto, zucchettos, zucchetti, archetto, marchetto, marchetti, Marinetti, marionette, minionette, Mignonette, mignonettes, midinette, Minette, Wanette, Waneta, Zaneta, ZETA, zoa, zoaea, zoaria, zoiatria, zoolatria, zoolatries, zoometries, zoometric, zoometrical, odometrical, pedometrical, sedimetrical, sedimetric, perimetric, trimetric, triquetric, triquetrum, triquetrous, triquetrously, triquetral, triquetra, triquet, turquet, turtlet, wartlet, wortle, wote, WTR, zer, zo-, ZIP, Zipah, ziram, Zirian, Zyryan, Zyrian, Zyrenian, Syryenian, sirenian, Tironian, zirconian, Zirianian, Sirianian, Susianian, Susiana, Tasiana, Tswana, Wana, Zina, Ziska, Zysk, Zink, Zirak, zirams, zirai, Zipa, Zion, Ziwot, Zino, Zins, Zinnes, zinnias, Zinnia, Zinn, zinke, Zirkle, zirkite, zirkelite, zinkenite, zinckenite, zincenite, zincite, zircite, Zionite, Zonites, zonitid, zoonitic, zoomimic, zoomimetic, nonmimetic, unmimetic, mimetic, pimelic, Timelia, Ximenia, Ximenez, Xymenes, Ximenes, Ximena, Xina, zing, zings, zingy, Zingg, zinged, zinked, zineb, zinebs, zincs, zincum, zoacum, zoarium, Zoarite, zoisite, zoisites, coesites, resites, verites, xerotes, zeroes, Zetes, zymes, zymoses, zymosans, zymosan, zymomin, zymome, zymoid, zymo-, zymin, zymite, zymic, zyme, zimme, zimmis, zimmy, zincy, zinco-, zircon, zircons, zirconyl, zirconic, zirconoid, Zirconia, zirconium, zirconiums, zirconias, Iconium, Timonium, titanium, titanous, tritonous, tritons, tuitions, tuitional, tuitionary, munitionary, munitioner, munitions, unition, ustion, Uwton, woon, WSN, Zan, zinc, zinco, zincous, zincoid, zincode, zincke, Zischke, kishke, Lishe, withe, writhy, writ's, writhe, wrixle, writee, wuntee, wunner, wusser, wuss, wu-su, wusp, Wusih, Wutsin, zuisin, unsin, Usun, Wsan, Xian, Zia, Zinah, Zinzar, zingaro, zingari, zingare, zingano, zinsang, zingani, zingana, ziganka, pianka, tranka, Urania, Vania, Zenia, Zetta, Zethar, zihar, Zima, zimmi, Zimmer, Zinder, zindiq, zincid, zincky, zincked, Zinck, Zipnick, zenick, zenith, zeniths, zenithal, lecithal, recital, tectal, victal, wittal, witwall, wittall, wittily, wittingly, writhingly, writhing, writhen, writter, written, writher, writhled, wrizzled, wrinkled, wrinklier, wrinkling, wringing, wronging, wrongish, wrongwise, wrongfile, wrongfuly, wrongously, wrongous, wrong'un, wrongful, wrothful, wrothfully, wrongfully, unwrongfully, unwrongful, strongfully, songfully, soulfully, unsoulfully, unsoulful, unskilful, unwilful, wilful, woful, would, wull, zill, zimb, zimbi, Zim, zym-, zygo-, zygous, zygotes ...
+
+Cluster 2 (size: 46):
+unphilosophized, unphilosophize, unphilosophic, unphilosophical, unphilosophically, philosophically, philosophical, philosophico-, philosophic, philosophize, philosophizes, philosophizers, philosophizer, philosophized, philosophiser, philosophister, philosophistic, philosophistical, philosophist, philosophism ... (+26 more)
+  Full list: unphilosophized, unphilosophize, unphilosophic, unphilosophical, unphilosophically, philosophically, philosophical, philosophico-, philosophic, philosophize, philosophizes, philosophizers, philosophizer, philosophized, philosophiser, philosophister, philosophistic, philosophistical, philosophist, philosophism, philosophised, philosophise, philosophies, philosophy's, philosophy, unphilosophy, nonphilosophy, nonphilosophic, nonphilosophies, nonphilosophical, nonphilosophically, psilosophy, psilosopher, philosophes, philosophess, philosopher's, philosophers, philosopheress, philosopher, philosopheme, philosophe, philosoph, chirosophist, philosophaster, philosophastry, dephilosophize
+
+Cluster 3 (size: 37):
+substitutionary, substitutionally, substitutional, substitutions, substitution, substitutive, unsubstitutive, nonsubstitutive, nonsubstitution, nonsubstitutional, nonsubstitutionary, nonsubstitutionally, monosubstitution, substitutively, substitutingly, substituting, substitute, substitutes, substituter, substituted ... (+17 more)
+  Full list: substitutionary, substitutionally, substitutional, substitutions, substitution, substitutive, unsubstitutive, nonsubstitutive, nonsubstitution, nonsubstitutional, nonsubstitutionary, nonsubstitutionally, monosubstitution, substitutively, substitutingly, substituting, substitute, substitutes, substituter, substituted, unsubstituted, nonsubstituted, monosubstituted, disubstituted, trisubstituted, presubstituted, resubstitute, presubstitute, parasubstituted, bisubstituted, resubstitution, trisubstitution, prosubstitution, presubstitution, presubstituting, disubstitution, bisubstitution
+
+Cluster 4 (size: 34):
+pharynogotome, pharyngotomy, pharyngotome, laryngotome, laryngotomies, laryngectomies, pharyngectomies, laryngectomized, laryngectomize, laryngectomee, laryngectomy, pharyngectomy, laryngotomy, laryngostomy, laryngoscopy, pharyngoscopy, pharyngoscope, laryngoscope, laryngoscopies, laryngoscopist ... (+14 more)
+  Full list: pharynogotome, pharyngotomy, pharyngotome, laryngotome, laryngotomies, laryngectomies, pharyngectomies, laryngectomized, laryngectomize, laryngectomee, laryngectomy, pharyngectomy, laryngotomy, laryngostomy, laryngoscopy, pharyngoscopy, pharyngoscope, laryngoscope, laryngoscopies, laryngoscopist, laryngoscopic, laryngoscopical, laryngoscopically, laryngology, pharyngology, pharyngoplegy, pharyngoplegic, pharyngoplegia, laryngoplegia, phalangology, laryngologic, laryngologist, laryngological, pharyngological
+
+Cluster 5 (size: 34):
+bibliopolism, bibliopolist, bibliopolistic, bibliophilistic, bibliophilist, bibliophilism, bibliophilic, bibliopolic, bibliopolical, bibliopolically, bibliopegically, bibliological, bibliopoly, bibliopolery, bibliopole, bibliopolar, bibliophobe, bibliophobia, bibliophile, bibliophily ... (+14 more)
+  Full list: bibliopolism, bibliopolist, bibliopolistic, bibliophilistic, bibliophilist, bibliophilism, bibliophilic, bibliopolic, bibliopolical, bibliopolically, bibliopegically, bibliological, bibliopoly, bibliopolery, bibliopole, bibliopolar, bibliophobe, bibliophobia, bibliophile, bibliophily, bibliophiles, bibliophil, bibliophage, bibliophagic, bibliophagist, bibliopegist, bibliopegistic, bibliopegistical, bibliopegic, bibliopegy, bibliology, bibliogony, bibliologist, bibliologies
+
+Cluster 6 (size: 32):
+pharmacophobia, pharmacoposia, pharmacopoeic, pharmacopoeist, pharmacopolist, pharmacologist, pharmacologists, pharmacologies, pharmacologic, pharmacological, pharmacologically, pharmacologia, pharmacopoeia, pharmacopoeias, pharmacopoeian, pharmacopoeial, pharmacopeias, pharmacopeian, pharmacopeial, pharmacopeia ... (+12 more)
+  Full list: pharmacophobia, pharmacoposia, pharmacopoeic, pharmacopoeist, pharmacopolist, pharmacologist, pharmacologists, pharmacologies, pharmacologic, pharmacological, pharmacologically, pharmacologia, pharmacopoeia, pharmacopoeias, pharmacopoeian, pharmacopoeial, pharmacopeias, pharmacopeian, pharmacopeial, pharmacopeia, pharmacopedic, pharmacopedics, pharmacopedia, pharmacology, pharmacognosia, pharmacognostic, pharmacognostics, pharmacognostical, pharmacognostically, pharmacognosis, pharmacognosist, pharmacognosy
+
+Cluster 7 (size: 31):
+quasi-reported, quasi-reformed, quasi-informed, quasi-informal, quasi-normal, quasi-normally, quasi-morally, quasi-totally, quasi-vitally, quasi-vital, quasi-total, quasi-royal, quasi-rural, quasi-rurally, quasi-royally, quasi-loyally, quasi-loyal, quasi-moral, quasi-formal, quasi-formally ... (+11 more)
+  Full list: quasi-reported, quasi-reformed, quasi-informed, quasi-informal, quasi-normal, quasi-normally, quasi-morally, quasi-totally, quasi-vitally, quasi-vital, quasi-total, quasi-royal, quasi-rural, quasi-rurally, quasi-royally, quasi-loyally, quasi-loyal, quasi-moral, quasi-formal, quasi-formally, quasi-informally, quasi-legal, quasi-legally, quasi-fatal, quasi-final, quasi-fiscal, quasi-fiscally, quasi-fatally, quasi-inferred, quasi-enforced, quasi-forced
+
+Cluster 8 (size: 31):
+reciprocatory, reciprocator, reciprocation, reciprocative, reciprocatist, reciprocating, unreciprocating, nonreciprocating, reciprocations, reciprocates, reciprocities, reciprocated, unreciprocated, reciprocate, reciprocity, reciprocality, reciprocally, unreciprocally, unreciprocal, reciprocal ... (+11 more)
+  Full list: reciprocatory, reciprocator, reciprocation, reciprocative, reciprocatist, reciprocating, unreciprocating, nonreciprocating, reciprocations, reciprocates, reciprocities, reciprocated, unreciprocated, reciprocate, reciprocity, reciprocality, reciprocally, unreciprocally, unreciprocal, reciprocal, reciprocant, reciprocals, reciprocable, irreciprocal, coreciprocal, nonreciprocal, nonreciprocals, nonreciprocally, reciprocalize, irreciprocity, reciprocantive
+
+Cluster 9 (size: 29):
+twenty-two, twenty-ton, twenty-one, Twenty-ounce, twenty-nine, twenty-ninth, twenty-sixth, twenty-six, twenty-fifth, twenty-inch, twenty-mile, twenty-line, twenty-five, twenty-man, twenty-mark, twenty-yard, twenty-word, twenty-wood, twenty-foot, twenty-knot ... (+9 more)
+  Full list: twenty-two, twenty-ton, twenty-one, Twenty-ounce, twenty-nine, twenty-ninth, twenty-sixth, twenty-six, twenty-fifth, twenty-inch, twenty-mile, twenty-line, twenty-five, twenty-man, twenty-mark, twenty-yard, twenty-word, twenty-wood, twenty-foot, twenty-knot, twenty-four, twenty-hour, twenty-fourth, twenty-fourmo, twenty-fourmos, twentyfourmo, twenty-year, twenty-gun, twenty-day
+
+Cluster 10 (size: 29):
+deanthropomorphize, deanthropomorphism, deanthropomorphic, anthropomorphic, anthroposophic, anthroposophist, anthropomorphist, anthropomorphize, anthropomorphized, anthropomorphite, anthropomorphitic, anthropomorphitism, anthropomorphism, anthropomorphisms, anthropomorphosis, anthropomorphous, anthropomorphously, anthropomorphised, anthropomorphise, Anthropomorphidae ... (+9 more)
+  Full list: deanthropomorphize, deanthropomorphism, deanthropomorphic, anthropomorphic, anthroposophic, anthroposophist, anthropomorphist, anthropomorphize, anthropomorphized, anthropomorphite, anthropomorphitic, anthropomorphitism, anthropomorphism, anthropomorphisms, anthropomorphosis, anthropomorphous, anthropomorphously, anthropomorphised, anthropomorphise, Anthropomorphidae, anthropomorphical, anthroposophical, anthropomorphitical, anthropomorphically, anthropomophitism, anthroposophy, anthroposcopy, Anthropomorpha, anthropomorph
+
+Cluster 11 (size: 29):
+toothed-billed, tooth-billed, smooth-billed, smooth-walled, smooth-tailed, smooth-tired, smooth-tined, smooth-winged, tooth-winged, smooth-rinded, smooth-sided, smooth-rimmed, smooth-limbed, smooth-combed, smooth-coated, smooth-handed, smooth-headed, smooth-leaved, tooth-leaved, smooth-legged ... (+9 more)
+  Full list: toothed-billed, tooth-billed, smooth-billed, smooth-walled, smooth-tailed, smooth-tired, smooth-tined, smooth-winged, tooth-winged, smooth-rinded, smooth-sided, smooth-rimmed, smooth-limbed, smooth-combed, smooth-coated, smooth-handed, smooth-headed, smooth-leaved, tooth-leaved, smooth-legged, smooth-edged, smooth-bedded, smooth-podded, smooth-bodied, smooth-haired, smooth-finned, smooth-skinned, smooth-chinned, smooth-bellied
+
+Cluster 12 (size: 28):
+philanthropistic, philanthropists, psilanthropist, psilanthropism, psilanthropic, psilanthropy, philanthropy, philanthropic, unphilanthropic, nonphilanthropic, nonphilanthropical, philanthropize, philanthropized, philanthropised, philanthropist, philanthropism, philanthropise, philanthropine, Philanthropinum, philanthropinism ... (+8 more)
+  Full list: philanthropistic, philanthropists, psilanthropist, psilanthropism, psilanthropic, psilanthropy, philanthropy, philanthropic, unphilanthropic, nonphilanthropic, nonphilanthropical, philanthropize, philanthropized, philanthropised, philanthropist, philanthropism, philanthropise, philanthropine, Philanthropinum, philanthropinism, philanthropinist, philanthropies, philanthropian, philanthropical, philanthropically, unphilanthropically, philanthrope, aphilanthropy
+
+Cluster 13 (size: 27):
+colegislator, legislator, legislature, legislature's, legislatures, legislatress, legislatresses, legislates, legislators, legislator's, legislations, legislational, legislation, legislative, unlegislative, unlegislatively, nonlegislatively, nonlegislative, legislatively, legislativ ... (+7 more)
+  Full list: colegislator, legislator, legislature, legislature's, legislatures, legislatress, legislatresses, legislates, legislators, legislator's, legislations, legislational, legislation, legislative, unlegislative, unlegislatively, nonlegislatively, nonlegislative, legislatively, legislativ, legislatrix, legislatrixes, legislatrices, legislating, legislated, unlegislated, legislate
+
+Cluster 14 (size: 24):
+cross-dating, cross-voting, cross-mating, cross-fading, crossroading, cross-reading, crossbreeding, cross-bedding, cross-bearing, cross-ferring, cross-firing, cross-string, cross-strung, cross-stringed, cross-striped, cross-striated, cross-springer, crossfiring, cross-filing, cross-bearings ... (+4 more)
+  Full list: cross-dating, cross-voting, cross-mating, cross-fading, crossroading, cross-reading, crossbreeding, cross-bedding, cross-bearing, cross-ferring, cross-firing, cross-string, cross-strung, cross-stringed, cross-striped, cross-striated, cross-springer, crossfiring, cross-filing, cross-bearings, cross-banding, crossbanding, crossbarring, cross-dyeing
+
+Cluster 15 (size: 24):
+twelve-stone, twelve-tone, twelve-line, twelve-pint, twelve-point, twelve-pound, twelve-pounder, twelve-part, twelve-carat, twelve-mile, twelve-hole, twelve-hour, twelve-bore, twelve-word, twelve-wired, twelve-sided, twelve-oared, twelve-rayed, twelve-gated, twelve-seated ... (+4 more)
+  Full list: twelve-stone, twelve-tone, twelve-line, twelve-pint, twelve-point, twelve-pound, twelve-pounder, twelve-part, twelve-carat, twelve-mile, twelve-hole, twelve-hour, twelve-bore, twelve-word, twelve-wired, twelve-sided, twelve-oared, twelve-rayed, twelve-gated, twelve-seated, twelve-armed, twelvescore, twelve-acre, twelve-spoke
+
+Cluster 16 (size: 24):
+unintellectuality, unintellectually, unintellectual, nonintellectual, nonintellectuals, nonintellectually, intellectual, intellectuals, intellectually, intellectuality, intellectualize, intellectualizes, intellectualizer, intellectualized, intellectualiser, intellectualist, intellectualistic, intellectualisms, intellectualism, unintellectualism ... (+4 more)
+  Full list: unintellectuality, unintellectually, unintellectual, nonintellectual, nonintellectuals, nonintellectually, intellectual, intellectuals, intellectually, intellectuality, intellectualize, intellectualizes, intellectualizer, intellectualized, intellectualiser, intellectualist, intellectualistic, intellectualisms, intellectualism, unintellectualism, intellectualised, intellectualise, intellectualities, deintellectualize
+
+Cluster 17 (size: 24):
+Trichodontidae, Triodontidae, Oreodontidae, oreodontine, Octodontidae, Octodontinae, Notodontidae, notodontid, notodontoid, notodontian, Hiodontidae, Diodontidae, Deinodontidae, Desmodontidae, Trachodontidae, trachodontid, trachodont, Trachodon, rachiodont, pachyodont ... (+4 more)
+  Full list: Trichodontidae, Triodontidae, Oreodontidae, oreodontine, Octodontidae, Octodontinae, Notodontidae, notodontid, notodontoid, notodontian, Hiodontidae, Diodontidae, Deinodontidae, Desmodontidae, Trachodontidae, trachodontid, trachodont, Trachodon, rachiodont, pachyodont, brachydont, brachydome, brachydomal, Brachycome
+
+Cluster 18 (size: 23):
+antitaxation, antihalation, annihilation, annihilator, annihilators, annihilatory, unannihilatory, annihilations, annihilationist, annihilationistic, annihilationistical, annihilationism, annihilating, annihilative, unannihilative, annihilate, coannihilate, annihilates, annihilated, unannihilated ... (+3 more)
+  Full list: antitaxation, antihalation, annihilation, annihilator, annihilators, annihilatory, unannihilatory, annihilations, annihilationist, annihilationistic, annihilationistical, annihilationism, annihilating, annihilative, unannihilative, annihilate, coannihilate, annihilates, annihilated, unannihilated, annihilable, unannihilable, nonannihilable
+
+Cluster 19 (size: 23):
+quasi-medieval, quasi-medical, quasi-radical, quasi-radically, quasi-tragically, quasi-magically, quasi-musically, quasi-musical, quasi-magical, quasi-magic, quasi-tragic, quasi-basic, quasi-logical, quasi-logically, quasi-comically, quasi-comical, quasi-comic, quasi-cynical, quasi-typical, quasi-typically ... (+3 more)
+  Full list: quasi-medieval, quasi-medical, quasi-radical, quasi-radically, quasi-tragically, quasi-magically, quasi-musically, quasi-musical, quasi-magical, quasi-magic, quasi-tragic, quasi-basic, quasi-logical, quasi-logically, quasi-comically, quasi-comical, quasi-comic, quasi-cynical, quasi-typical, quasi-typically, quasi-cynically, quasi-medically, quasi-basically
+
+Cluster 20 (size: 23):
+wound-producing, world-producing, work-producing, wool-producing, oil-producing, oat-producing, wax-producing, gas-producing, outproducing, heat-producing, wheat-producing, tea-producing, teak-producing, rent-producing, rent-reducing, heat-reducing, fat-reducing, coal-producing, corn-producing, coral-producing ... (+3 more)
+  Full list: wound-producing, world-producing, work-producing, wool-producing, oil-producing, oat-producing, wax-producing, gas-producing, outproducing, heat-producing, wheat-producing, tea-producing, teak-producing, rent-producing, rent-reducing, heat-reducing, fat-reducing, coal-producing, corn-producing, coral-producing, cold-producing, food-producing, sound-producing
+
+
+Words with most similar neighbors:
+--------------------------------------------------------------------------------
+
+'AES' (2,034 neighbors):
+  - ASS (dist: 1)
+  - ays (dist: 1)
+  - DES (dist: 1)
+  - AMS (dist: 1)
+  - NES (dist: 1)
+  - ages (dist: 1)
+  - Wes (dist: 1)
+  - Mes (dist: 1)
+  - ae- (dist: 1)
+  - AIS (dist: 1)
+  - ae. (dist: 1)
+  - Aves (dist: 1)
+  - AEA (dist: 1)
+  - AEC (dist: 1)
+  - ARS (dist: 1)
+
+'AIS' (2,030 neighbors):
+  - Sais (dist: 1)
+  - yis (dist: 1)
+  - ARIS (dist: 1)
+  - AIR (dist: 1)
+  - Acis (dist: 1)
+  - WAIS (dist: 1)
+  - AIDS (dist: 1)
+  - DIS (dist: 1)
+  - NIS (dist: 1)
+  - airs (dist: 1)
+  - AID (dist: 1)
+  - Avis (dist: 1)
+  - ays (dist: 1)
+  - AIPS (dist: 1)
+  - AISI (dist: 1)
+
+'ARA' (2,011 neighbors):
+  - art (dist: 1)
+  - arb (dist: 1)
+  - arba (dist: 1)
+  - ARU (dist: 1)
+  - ARC (dist: 1)
+  - arca (dist: 1)
+  - AMA (dist: 1)
+  - Mara (dist: 1)
+  - PRA (dist: 1)
+  - APA (dist: 1)
+  - ATA (dist: 1)
+  - ard (dist: 1)
+  - Arda (dist: 1)
+  - Arta (dist: 1)
+  - Aira (dist: 1)
+
+'ARE' (1,981 neighbors):
+  - ARC (dist: 1)
+  - area (dist: 1)
+  - Mare (dist: 1)
+  - ure (dist: 1)
+  - Dare (dist: 1)
+  - Arde (dist: 1)
+  - ard (dist: 1)
+  - ate (dist: 1)
+  - Arce (dist: 1)
+  - ade (dist: 1)
+  - Arbe (dist: 1)
+  - arb (dist: 1)
+  - Pare (dist: 1)
+  - gre (dist: 1)
+  - Arae (dist: 1)
+
+'EAS' (1,926 neighbors):
+  - eats (dist: 1)
+  - easy (dist: 1)
+  - was (dist: 1)
+  - Eads (dist: 1)
+  - East (dist: 1)
+  - SAS (dist: 1)
+  - eat (dist: 1)
+  - ead (dist: 1)
+  - e's (dist: 1)
+  - EIS (dist: 1)
+  - EPS (dist: 1)
+  - EASI (dist: 1)
+  - EAA (dist: 1)
+  - ea. (dist: 1)
+  - CAS (dist: 1)
+
+'SAS' (1,924 neighbors):
+  - SWS (dist: 1)
+  - Sal (dist: 1)
+  - Saks (dist: 1)
+  - SOS (dist: 1)
+  - Vas (dist: 1)
+  - Sak (dist: 1)
+  - saj (dist: 1)
+  - sav (dist: 1)
+  - BAS (dist: 1)
+  - says (dist: 1)
+  - Sais (dist: 1)
+  - FAS (dist: 1)
+  - SAW (dist: 1)
+  - saws (dist: 1)
+  - SSS (dist: 1)
+
+'ARS' (1,910 neighbors):
+  - vars (dist: 1)
+  - arms (dist: 1)
+  - arn (dist: 1)
+  - ors (dist: 1)
+  - ARE (dist: 1)
+  - ans (dist: 1)
+  - ATS (dist: 1)
+  - ATRS (dist: 1)
+  - DRS (dist: 1)
+  - ARO (dist: 1)
+  - urs (dist: 1)
+  - MARS (dist: 1)
+  - IRS (dist: 1)
+  - GRS (dist: 1)
+  - ARP (dist: 1)
+
+'RAS' (1,910 neighbors):
+  - IAS (dist: 1)
+  - RMAS (dist: 1)
+  - ryas (dist: 1)
+  - RIAS (dist: 1)
+  - gras (dist: 1)
+  - RHS (dist: 1)
+  - RGS (dist: 1)
+  - RFS (dist: 1)
+  - has (dist: 1)
+  - res (dist: 1)
+  - RMS (dist: 1)
+  - yas (dist: 1)
+  - RDS (dist: 1)
+  - RCS (dist: 1)
+  - IRAS (dist: 1)
+
+'CAS' (1,891 neighbors):
+  - cams (dist: 1)
+  - CAI (dist: 1)
+  - cay (dist: 1)
+  - CAIS (dist: 1)
+  - cays (dist: 1)
+  - Cal (dist: 1)
+  - Jas (dist: 1)
+  - CTS (dist: 1)
+  - CALS (dist: 1)
+  - CAM (dist: 1)
+  - cag (dist: 1)
+  - CAN (dist: 1)
+  - CSS (dist: 1)
+  - CAP (dist: 1)
+  - c's (dist: 1)
+
+'AIA' (1,868 neighbors):
+  - Aias (dist: 1)
+  - Via (dist: 1)
+  - ADA (dist: 1)
+  - AHA (dist: 1)
+  - awa (dist: 1)
+  - Lia (dist: 1)
+  - ASA (dist: 1)
+  - ALA (dist: 1)
+  - Kaia (dist: 1)
+  - Ania (dist: 1)
+  - Paia (dist: 1)
+  - AIAA (dist: 1)
+  - Asia (dist: 1)
+  - AIC (dist: 1)
+  - AID (dist: 1)
+
+'mas' (1,860 neighbors):
+  - MALS (dist: 1)
+  - May (dist: 1)
+  - Mus (dist: 1)
+  - PAS (dist: 1)
+  - meas (dist: 1)
+  - Mam (dist: 1)
+  - MFS (dist: 1)
+  - QAS (dist: 1)
+  - RAS (dist: 1)
+  - MKS (dist: 1)
+  - MARS (dist: 1)
+  - IMAS (dist: 1)
+  - MAC (dist: 1)
+  - Mai (dist: 1)
+  - OAS (dist: 1)
+
+'AAS' (1,858 neighbors):
+  - yas (dist: 1)
+  - Vas (dist: 1)
+  - paas (dist: 1)
+  - ABS (dist: 1)
+  - AOS (dist: 1)
+  - ALS (dist: 1)
+  - mas (dist: 1)
+  - DAS (dist: 1)
+  - IAS (dist: 1)
+  - was (dist: 1)
+  - EAS (dist: 1)
+  - Las (dist: 1)
+  - ADS (dist: 1)
+  - agas (dist: 1)
+  - baas (dist: 1)
+
+'OAS' (1,854 neighbors):
+  - OAO (dist: 1)
+  - FAS (dist: 1)
+  - oam (dist: 1)
+  - mas (dist: 1)
+  - OBS (dist: 1)
+  - OES (dist: 1)
+  - okas (dist: 1)
+  - has (dist: 1)
+  - moas (dist: 1)
+  - QAS (dist: 1)
+  - oos (dist: 1)
+  - Jas (dist: 1)
+  - Las (dist: 1)
+  - TAS (dist: 1)
+  - Boas (dist: 1)
+
+'AOS' (1,851 neighbors):
+  - a's (dist: 1)
+  - AOCS (dist: 1)
+  - Jos (dist: 1)
+  - aob (dist: 1)
+  - AOA (dist: 1)
+  - DOS (dist: 1)
+  - ARS (dist: 1)
+  - ans (dist: 1)
+  - FOS (dist: 1)
+  - Naos (dist: 1)
+  - ACS (dist: 1)
+  - ahs (dist: 1)
+  - Taos (dist: 1)
+  - KAOS (dist: 1)
+  - AIS (dist: 1)
+
+'ALA' (1,837 neighbors):
+  - sala (dist: 1)
+  - ALU (dist: 1)
+  - hala (dist: 1)
+  - SLA (dist: 1)
+  - Bala (dist: 1)
+  - Alva (dist: 1)
+  - alga (dist: 1)
+  - AEA (dist: 1)
+  - Alda (dist: 1)
+  - AUA (dist: 1)
+  - Ald (dist: 1)
+  - Aila (dist: 1)
+  - alw (dist: 1)
+  - ALM (dist: 1)
+  - ASA (dist: 1)
+
+'Las' (1,837 neighbors):
+  - lask (dist: 1)
+  - CAS (dist: 1)
+  - Lae (dist: 1)
+  - lads (dist: 1)
+  - RAS (dist: 1)
+  - EAS (dist: 1)
+  - Vas (dist: 1)
+  - Lars (dist: 1)
+  - Lad (dist: 1)
+  - lasa (dist: 1)
+  - Lyas (dist: 1)
+  - lase (dist: 1)
+  - Lias (dist: 1)
+  - lacs (dist: 1)
+  - Lash (dist: 1)
+
+'PAS' (1,809 neighbors):
+  - PSS (dist: 1)
+  - pasi (dist: 1)
+  - OAS (dist: 1)
+  - pash (dist: 1)
+  - BAS (dist: 1)
+  - Vas (dist: 1)
+  - pase (dist: 1)
+  - pts (dist: 1)
+  - RAS (dist: 1)
+  - PDS (dist: 1)
+  - pars (dist: 1)
+  - Ptas (dist: 1)
+  - spas (dist: 1)
+  - mas (dist: 1)
+  - pask (dist: 1)
+
+'ale' (1,807 neighbors):
+  - cle (dist: 1)
+  - AHE (dist: 1)
+  - aloe (dist: 1)
+  - ales (dist: 1)
+  - ade (dist: 1)
+  - Alep (dist: 1)
+  - alen (dist: 1)
+  - Alem (dist: 1)
+  - ule (dist: 1)
+  - ALP (dist: 1)
+  - arle (dist: 1)
+  - Bale (dist: 1)
+  - Alek (dist: 1)
+  - Hale (dist: 1)
+  - ALS (dist: 1)
+
+'BAS' (1,794 neighbors):
+  - B/S (dist: 1)
+  - mas (dist: 1)
+  - Bac (dist: 1)
+  - TAS (dist: 1)
+  - EAS (dist: 1)
+  - Babs (dist: 1)
+  - RAS (dist: 1)
+  - Vas (dist: 1)
+  - PAS (dist: 1)
+  - BTS (dist: 1)
+  - BCS (dist: 1)
+  - Bab (dist: 1)
+  - baas (dist: 1)
+  - BPS (dist: 1)
+  - BAA (dist: 1)
+
+'res' (1,781 neighbors):
+  - Rep (dist: 1)
+  - yes (dist: 1)
+  - RPS (dist: 1)
+  - Resa (dist: 1)
+  - req (dist: 1)
+  - reps (dist: 1)
+  - Mes (dist: 1)
+  - r's (dist: 1)
+  - Bres (dist: 1)
+  - Rese (dist: 1)
+  - REO (dist: 1)
+  - RSS (dist: 1)
+  - REN (dist: 1)
+  - ires (dist: 1)
+  - tres (dist: 1)
