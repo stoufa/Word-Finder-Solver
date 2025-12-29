@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Word Finder Tools{% endblock %}
+
+{% block content %}
+<div class="hero">
+    <h1>Welcome to Word Finder Tools</h1>
+    <p class="subtitle">Three powerful tools to help you find, create, and solve word puzzles</p>
+    <p class="word-count">📚 Loaded <strong>{{ "{:,}".format(word_count) }}</strong> words in dictionary</p>
+</div>
+
+<div class="tools-grid">
+    <div class="tool-card">
+        <div class="tool-icon">🔍</div>
+        <h2>Find Words</h2>
+        <p>Generate all possible words from given letters with optional patterns. Perfect for anagrams and word games.</p>
+        <ul class="feature-list">
+            <li>Custom letter sets</li>
+            <li>Pattern matching with wildcards</li>
+            <li>Letter exclusion</li>
+            <li>Specific word length</li>
+        </ul>
+        <a href="{{ url_for('find_words_page') }}" class="btn btn-primary">Open Find Words</a>
+    </div>
+
+    <div class="tool-card">
+        <div class="tool-icon">📝</div>
+        <h2>Word Finder</h2>
+        <p>Find all words that can be made from a given set of letters, sorted by length. Great for Scrabble and similar games.</p>
+        <ul class="feature-list">
+            <li>Letter pool matching</li>
+            <li>Handles duplicate letters</li>
+            <li>Results sorted by length</li>
+            <li>Fast dictionary lookup</li>
+        </ul>
+        <a href="{{ url_for('word_finder_page') }}" class="btn btn-primary">Open Word Finder</a>
+    </div>
+
+    <div class="tool-card">
+        <div class="tool-icon">🎯</div>
+        <h2>Wordle Solver</h2>
+        <p>Solve Wordle puzzles efficiently with intelligent constraint-based filtering and best guess recommendations.</p>
+        <ul class="feature-list">
+            <li>Visual feedback interface</li>
+            <li>Smart guess recommendations</li>
+            <li>Best opening words</li>
+            <li>Real-time filtering</li>
+        </ul>
+        <a href="{{ url_for('wordle_solver_page') }}" class="btn btn-primary">Open Wordle Solver</a>
+    </div>
+</div>
+
+<div class="info-section">
+    <h2>How to Use</h2>
+    <div class="usage-grid">
+        <div class="usage-item">
+            <h3>Find Words</h3>
+            <p>Enter the letters you want to use, specify the word length, and optionally add a pattern (use underscore _ as wildcard). You can also exclude specific letters.</p>
+            <p class="example"><strong>Example:</strong> Letters: "abcde", Length: 4 → "abed", "bead", "cade", etc.</p>
+        </div>
+        <div class="usage-item">
+            <h3>Word Finder</h3>
+            <p>Provide a pool of letters (including duplicates), and the tool will find all valid words that can be formed using those letters.</p>
+            <p class="example"><strong>Example:</strong> Letters: "esdat" → "stead", "sate", "teas", "eat", etc.</p>
+        </div>
+        <div class="usage-item">
+            <h3>Wordle Solver</h3>
+            <p>Enter your guess and click each letter to cycle through gray (not in word), yellow (in word, wrong position), and green (correct position). Get instant suggestions for your next guess.</p>
+            <p class="example"><strong>Example:</strong> Start with "slate", mark feedback, get optimized next guess</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
+

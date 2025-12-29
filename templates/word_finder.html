@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+
+{% block title %}Word Finder - Word Finder Tools{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <h1>📝 Word Finder</h1>
+    <p>Find all words that can be made from your letters, sorted by length</p>
+</div>
+
+<div class="input-section" style="margin-bottom: 2rem;">
+    <form id="wordFinderForm">
+        <div class="form-group">
+            <label for="letters">Your Letters:</label>
+            <input type="text" id="letters" name="letters" placeholder="e.g., esdat or programming" class="form-input" required>
+            <small class="form-help">Enter any letters (duplicates allowed). The tool will find all words you can make.</small>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-large">Find Words</button>
+    </form>
+</div>
+
+<div class="results-section">
+    <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+        <p>Searching dictionary...</p>
+    </div>
+
+    <div id="error" class="alert alert-error hidden"></div>
+
+    <div id="results" class="hidden">
+        <div class="results-header">
+            <h2>Words Found</h2>
+            <div class="results-stats">
+                <span id="totalCount" class="stat-badge">0 total words</span>
+            </div>
+        </div>
+        <div id="wordsByLength"></div>
+    </div>
+</div>
+
+<div class="info-box">
+    <h3>💡 How It Works</h3>
+    <ul>
+        <li><strong>Letter Matching:</strong> Finds all words that can be formed using your available letters</li>
+        <li><strong>Duplicates:</strong> If you enter "programming", you can use 'g' twice, 'm' twice, etc.</li>
+        <li><strong>Sorting:</strong> Results are grouped by word length, longest first</li>
+        <li><strong>Perfect for:</strong> Scrabble, Words with Friends, anagram games</li>
+    </ul>
+    <h4>Examples:</h4>
+    <ul>
+        <li><strong>Input:</strong> "esdat" → <strong>Output:</strong> "stead" (5), "sate" (4), "teas" (4), "eat" (3), etc.</li>
+        <li><strong>Input:</strong> "programming" → All words you can make from these letters</li>
+    </ul>
+</div>
+
+<script src="{{ url_for('static', filename='js/word_finder.js') }}"></script>
+{% endblock %}
+

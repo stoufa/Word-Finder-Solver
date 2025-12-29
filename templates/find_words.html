@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+
+{% block title %}Find Words - Word Finder Tools{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <h1>🔍 Find Words</h1>
+    <p>Generate all possible words from given letters with optional patterns</p>
+</div>
+
+<div class="tool-container">
+    <div class="input-section">
+        <form id="findWordsForm">
+            <div class="form-group">
+                <label for="letters">Letters to Use:</label>
+                <input type="text" id="letters" name="letters" placeholder="e.g., abcdefgh" class="form-input">
+                <small class="form-help">Enter the letters you want to use (default: full alphabet)</small>
+            </div>
+
+            <div class="form-group">
+                <label for="exclude">Exclude Letters:</label>
+                <input type="text" id="exclude" name="exclude" placeholder="e.g., xyz" class="form-input">
+                <small class="form-help">Letters to exclude from the alphabet</small>
+            </div>
+
+            <div class="form-group">
+                <label for="length">Word Length:</label>
+                <input type="number" id="length" name="length" min="1" max="15" placeholder="e.g., 5" class="form-input">
+                <small class="form-help">Required unless pattern is provided</small>
+            </div>
+
+            <div class="form-group">
+                <label for="pattern">Pattern (optional):</label>
+                <input type="text" id="pattern" name="pattern" placeholder="e.g., t__s or _a_e" class="form-input">
+                <small class="form-help">Use underscore (_) as wildcard. Length will be inferred from pattern.</small>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-large">Find Words</button>
+                <button type="button" id="resetForm" class="btn btn-secondary">Reset</button>
+            </div>
+        </form>
+    </div>
+
+    <div class="results-section">
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Searching for words...</p>
+        </div>
+
+        <div id="error" class="alert alert-error hidden"></div>
+
+        <div id="results" class="hidden">
+            <div class="results-header">
+                <h2>Results</h2>
+                <div class="results-stats">
+                    <span id="wordCount" class="stat-badge">0 words</span>
+                    <span id="checkedCount" class="stat-badge">0 checked</span>
+                </div>
+            </div>
+            <div id="wordList" class="word-grid"></div>
+        </div>
+    </div>
+</div>
+
+<div class="info-box">
+    <h3>💡 Tips</h3>
+    <ul>
+        <li><strong>Hangman Helper:</strong> When there are too many combinations, the tool suggests the best letters to try based on frequency!</li>
+        <li><strong>Performance:</strong> Using fewer letters or specific patterns will speed up the search</li>
+        <li><strong>Patterns:</strong> Use underscores to match any letter (e.g., "c_t" matches "cat", "cot", "cut")</li>
+        <li><strong>Exclusions:</strong> If you want all letters except some, leave "Letters" empty and use "Exclude"</li>
+        <li><strong>Examples:</strong>
+            <ul>
+                <li>Letters: "abcde", Length: 4 → all 4-letter permutations</li>
+                <li>Pattern: "t__s" → all 4-letter words starting with 't' and ending with 's'</li>
+                <li><strong>Hangman:</strong> Length: 8, Exclude: "ac" → get letter suggestions ranked by likelihood!</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h3 style="margin-top: 1.5rem;">🎯 Perfect for Hangman!</h3>
+    <ol>
+        <li>Set the word length (e.g., 8)</li>
+        <li>Add letters you've tried as "Exclude" (e.g., "ac")</li>
+        <li>If you know some letters, add them to Pattern (e.g., "_a___e__")</li>
+        <li>Get ranked letter suggestions - try them in order!</li>
+        <li>As you find more letters, update the pattern and exclusions</li>
+    </ol>
+</div>
+
+<script src="{{ url_for('static', filename='js/find_words.js') }}"></script>
+{% endblock %}
+

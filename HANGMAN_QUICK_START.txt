@@ -1,0 +1,67 @@
+═══════════════════════════════════════════════════════════════
+                 🎯 HANGMAN HELPER - QUICK START
+═══════════════════════════════════════════════════════════════
+WHAT IT DOES:
+When there are too many word combinations (>10 million), the app
+now suggests the BEST LETTERS TO TRY instead of just showing an error!
+═══════════════════════════════════════════════════════════════
+HOW TO USE:
+1. Go to: http://localhost:5000/find-words
+2. Enter your Hangman game info:
+   - Word Length: (e.g., 8)
+   - Exclude Letters: (letters you tried wrong, e.g., "ac")
+   - Pattern: (if you know some letters, e.g., "_a___e__")
+3. Click "Find Words"
+4. Get ranked letter suggestions:
+   ┌──────────────────────────────────────┐
+   │ 1. E: 74.53% of matching words      │
+   │ 2. I: 57.31% of matching words      │
+   │ 3. S: 53.57% of matching words      │
+   │ ... (up to 10 suggestions)           │
+   └──────────────────────────────────────┘
+5. Try the letters in order (#1, then #2, then #3...)
+6. Update pattern and exclusions as you go
+7. Win the game! 🎉
+═══════════════════════════════════════════════════════════════
+EXAMPLE WORKFLOW:
+Game Start:
+  Word: _ _ _ _ _ _ _ _ (8 letters)
+  ↓
+  App Input: Length=8
+  ↓
+  Suggestion: Try "E" (74.53%)
+After trying E (found at position 5):
+  Word: _ _ _ _ E _ _ _
+  ↓
+  App Input: Length=8, Pattern=____e___, Exclude=wrong_letters
+  ↓
+  New Suggestion: Try "I" (updated percentage)
+Keep going:
+  Word: _ A _ _ E _ _ _
+  ↓
+  App Input: Length=8, Pattern=_a__e___, Exclude=wrong_letters
+  ↓
+  Even better suggestions!
+═══════════════════════════════════════════════════════════════
+WHY IT WORKS:
+✓ Analyzes ACTUAL matching words (not just general frequency)
+✓ Accounts for your pattern and exclusions
+✓ Shows percentage of matching words with each letter
+✓ Ranks by likelihood (most likely first)
+✓ Updates suggestions as you narrow down
+═══════════════════════════════════════════════════════════════
+TIPS:
+💡 Always add wrong letters to "Exclude"
+💡 Update pattern as soon as you find a letter
+💡 Trust the percentages - higher = more likely
+💡 Usually solve in 6-8 guesses with this method!
+═══════════════════════════════════════════════════════════════
+TEST IT NOW:
+Your exact example:
+  Length: 8
+  Exclude: ac
+  ↓
+  Result: E (74.53%), I (57.31%), S (53.57%), ...
+═══════════════════════════════════════════════════════════════
+Perfect for: Hangman, Wordle, Crosswords, Word Games!
+═══════════════════════════════════════════════════════════════

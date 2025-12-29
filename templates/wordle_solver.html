@@ -1,0 +1,119 @@
+{% extends "base.html" %}
+
+{% block title %}Wordle Solver - Word Finder Tools{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <h1>🎯 Wordle Solver</h1>
+    <p>Solve Wordle puzzles with intelligent constraint-based filtering</p>
+</div>
+
+<div class="wordle-container">
+    <div class="wordle-left">
+        <div class="openers-section">
+            <h3>🔥 Best Opening Words</h3>
+            <div class="opener-grid">
+                {% for opener in openers %}
+                <button class="opener-btn" onclick="useOpener('{{ opener }}')">{{ opener }}</button>
+                {% endfor %}
+            </div>
+            <p class="opener-tip">💡 These words have high information gain</p>
+        </div>
+
+        <div class="guess-input-section">
+            <h3>Enter Your Guess</h3>
+            <div class="guess-input-container">
+                <input type="text" id="guessInput" maxlength="5" placeholder="5-letter word" class="guess-input">
+            </div>
+            <div class="letter-boxes" id="letterBoxes">
+                <!-- Will be populated by JavaScript -->
+            </div>
+            <div class="form-group" style="margin-top: 1rem;">
+                <label for="excludeLetters">Exclude Letters (optional):</label>
+                <input type="text" id="excludeLetters" placeholder="e.g., jqxz" class="form-input" style="text-transform: lowercase;">
+                <small class="form-help">Enter letters to exclude from suggestions (like the CLI version)</small>
+            </div>
+            <div class="wordle-actions">
+                <button id="submitGuess" class="btn btn-primary">Submit Guess</button>
+                <button id="applyExclude" class="btn btn-secondary">Apply Exclusions</button>
+                <button id="resetSolver" class="btn btn-secondary">Reset</button>
+            </div>
+        </div>
+
+        <div class="history-section" id="historySection">
+            <h3>Guess History</h3>
+            <div id="guessHistory"></div>
+        </div>
+    </div>
+
+    <div class="wordle-right">
+        <div class="suggestions-section">
+            <div class="suggestions-header">
+                <h3>Suggestions</h3>
+                <div class="suggestion-stats">
+                    <span id="remainingCount" class="stat-badge">0 possible words</span>
+                </div>
+            </div>
+
+            <div id="bestGuess" class="best-guess hidden">
+                <h4>💡 Recommended Next Guess:</h4>
+                <div class="best-guess-word"></div>
+            </div>
+
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>Analyzing...</p>
+            </div>
+
+            <div id="suggestions" class="suggestions-list"></div>
+        </div>
+
+        <div class="constraints-section">
+            <h3>Current Constraints</h3>
+            <div id="constraintsDisplay">
+                <div class="constraint-group">
+                    <strong>🟩 Green (correct position):</strong>
+                    <span id="greenLetters" class="constraint-value">None</span>
+                </div>
+                <div class="constraint-group">
+                    <strong>🟨 Yellow (wrong position):</strong>
+                    <span id="yellowLetters" class="constraint-value">None</span>
+                </div>
+                <div class="constraint-group">
+                    <strong>⬜ Gray (not in word):</strong>
+                    <span id="grayLetters" class="constraint-value">None</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="info-box">
+    <h3>💡 How to Use</h3>
+    <ol>
+        <li><strong>Start:</strong> Use one of the best opening words or enter your own</li>
+        <li><strong>Enter Guess:</strong> Type your 5-letter word and press Enter or click Submit</li>
+        <li><strong>Mark Feedback:</strong> Click each letter to cycle through:
+            <ul>
+                <li>⬜ <strong>Gray</strong> - Letter not in the word</li>
+                <li>🟨 <strong>Yellow</strong> - Letter in word, wrong position</li>
+                <li>🟩 <strong>Green</strong> - Letter in correct position</li>
+            </ul>
+        </li>
+        <li><strong>Get Suggestions:</strong> View filtered word list and recommended next guess</li>
+        <li><strong>Repeat:</strong> Continue until you find the word!</li>
+    </ol>
+    <h4>Tips:</h4>
+    <ul>
+        <li>Start with words containing common vowels (E, A, R, S, T)</li>
+        <li>Use the recommended guess for maximum information gain</li>
+        <li>Pay attention to the unique letter count in suggestions</li>
+    </ul>
+</div>
+
+<script>
+    const sessionId = 'session_' + Date.now();
+</script>
+<script src="{{ url_for('static', filename='js/wordle_solver.js') }}"></script>
+{% endblock %}
+
